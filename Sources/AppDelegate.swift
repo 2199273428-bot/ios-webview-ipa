@@ -25,9 +25,8 @@ class MainViewController: UIViewController {
         webView = WKWebView(frame: view.bounds, configuration: config)
         webView.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         view.addSubview(webView)
-        if let htmlPath = Bundle.main.path(forResource: "index", ofType: "html"),
-               let htmlString = try? String(contentsOfFile: htmlPath, encoding: .utf8) {
-                webView.loadHTMLString(htmlString, baseURL: Bundle.main.bundleURL)
-            }
+        if let url = URL(string: "https://uwu-79q.pages.dev/") {
+    webView.load(URLRequest(url: url))
+}
     }
 }
