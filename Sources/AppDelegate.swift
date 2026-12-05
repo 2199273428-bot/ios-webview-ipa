@@ -25,6 +25,7 @@ class MainViewController: UIViewController {
         webView = WKWebView(frame: view.bounds, configuration: config)
         webView.autoresizingMask = [.flexibleWidth, .flexibleHeight]
         view.addSubview(webView)
+        webView.scrollView.contentInsetAdjustmentBehavior = .never
         if let url = URL(string: "https://uwu-79q.pages.dev/") {
     webView.load(URLRequest(url: url))
 }
